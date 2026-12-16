@@ -2,8 +2,7 @@
 title: "Publikationen"
 listing:
   contents: ../data/de/publications.yml
-  type: default
-  fields: [date, title, author, description, categories]
+  template: ../_templates/listing-years.ejs
   date-format: "YYYY"
   sort: "date desc"
   sort-ui: false

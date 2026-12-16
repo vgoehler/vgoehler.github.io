@@ -2,8 +2,7 @@
 title: "Talks and Outreach"
 listing:
   contents: data/talks.yml
-  type: default
-  fields: [date, title, description, categories]
+  template: _templates/listing-years.ejs
   date-format: "MMMM YYYY"
   sort: "date desc"
   sort-ui: false

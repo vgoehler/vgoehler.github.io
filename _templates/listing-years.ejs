@@ -1,0 +1,67 @@
+<%
+// List grouped by year, used by the publications and talks pages.
+// Items need title, date and categories; author, description and path are optional.
+// The year heading is shown on the first visible item of each year; the script
+// at the end keeps that right while the category filter or search hides items.
+const OWN_NAME = "Volker Göhler";
+const slug = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const yearOf = (item) => { const m = String(item.date ?? "").match(/\d{4}/); return m ? m[0] : ""; };
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const authors = (item) => {
+  if (!item.author) return "";
+  // Quarto hands the authors over as one string, joined with ", ".
+  // In these templates <%= is raw output and <%- escapes.
+  const list = Array.isArray(item.author) ? item.author : String(item.author).split(/,\s*/);
+  return list.map(a => { const n = typeof a === "string" ? a : (a.name ?? a); return n === OWN_NAME ? `<strong>${esc(n)}</strong>` : esc(n); }).join(", ");
+};
+const isDoi = (p) => typeof p === "string" && p.startsWith("https://doi.org/");
+// same encoding as the category list on the right (URI-encoded, then base64)
+const b64 = (s) => btoa(encodeURIComponent(s));
+let lastYear = null;
+%>
+
+```{=html}
+<div class="list year-list">
+<% for (const item of items) {
+     const year = yearOf(item);
+     const first = year !== lastYear; lastYear = year;
+     const isTalk = !item.author;
+%>
+  <div class="year-item <%- first ? 'year-first' : '' %>" data-year="<%- year %>" <%= metadataAttrs(item) %>>
+    <div class="year-heading"><%- year %></div>
+    <div class="year-entry">
+      <div class="entry-title">
+        <% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %>
+      </div>
+      <% if (item.author) { %><div class="entry-authors"><%= authors(item) %></div><% } %>
+      <div class="entry-meta">
+        <% if (isTalk && item.date) { %><span class="entry-date"><%= item.date %></span><% } %>
+        <% if (item.description) { %><span class="entry-venue"><%= item.description %></span><% } %>
+      </div>
+      <div class="entry-tags">
+        <% for (const category of (item.categories ?? [])) { %>
+          <span class="entry-badge badge-<%- slug(category) %>" role="button" tabindex="0" onclick="window.quartoListingCategory('<%= b64(category) %>'); return false;"><%= category %></span>
+        <% } %>
+        <% if (isDoi(item.path)) { %><a class="entry-doi" href="<%- item.path %>">DOI <%- item.path.replace("https://doi.org/", "") %></a><% } %>
+      </div>
+    </div>
+  </div>
+<% } %>
+</div>
+
+<script>
+(() => {
+  const list = document.currentScript.previousElementSibling;
+  const update = () => {
+    let last = null;
+    for (const el of list.querySelectorAll(".year-item")) {
+      if (el.offsetParent === null) continue;
+      el.classList.toggle("year-first", el.dataset.year !== last);
+      last = el.dataset.year;
+    }
+  };
+  new MutationObserver(update).observe(list, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class"] });
+  window.addEventListener("load", update);
+})();
+</script>
+```

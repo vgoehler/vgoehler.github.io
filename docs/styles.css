@@ -1,8 +1,3 @@
-/* Listing: no image column, compact entries */
-.quarto-listing-default .thumbnail { display: none; }
-.quarto-post .listing-description { font-style: italic; }
-.quarto-post .listing-title { font-size: 1.15rem; }
-
 /* Contact card on the home page, colours follow the light/dark theme */
 .contact-card {
   border: 1px solid rgba(127, 127, 127, 0.3);
@@ -33,3 +28,54 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 0.45em;
 }
+
+/* Publications and talks, grouped by year (_templates/listing-years.ejs) */
+.year-list { margin-top: 0.5rem; }
+.year-item .year-heading { display: none; }
+.year-item.year-first .year-heading {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--bs-link-color);
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid rgba(127, 127, 127, 0.3);
+}
+.year-item:first-child .year-heading { margin-top: 0.5rem; }
+.year-entry {
+  border-left: 3px solid rgba(127, 127, 127, 0.25);
+  padding: 0.35rem 0 0.35rem 1rem;
+  margin: 0 0 1.1rem 0.25rem;
+  transition: border-color 0.15s;
+}
+.year-entry:hover { border-left-color: var(--bs-link-color); }
+.entry-title { font-size: 1.08rem; font-weight: 600; line-height: 1.35; }
+.entry-title a { color: inherit; font-weight: inherit; text-decoration: none; }
+.entry-title a:hover { color: var(--bs-link-color); text-decoration: underline; }
+.entry-authors { margin-top: 0.15rem; font-size: 0.95rem; }
+.entry-meta { font-size: 0.92rem; opacity: 0.8; margin-top: 0.1rem; }
+.entry-meta .entry-venue { font-style: italic; }
+.entry-meta .entry-date + .entry-venue::before { content: " · "; font-style: normal; }
+.entry-tags { margin-top: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.entry-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.12rem 0.5rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  border: 1px solid currentColor;
+}
+.entry-doi { font-size: 0.8rem; opacity: 0.75; }
+
+/* one colour per type, English and German names */
+.badge-conference-paper, .badge-konferenzbeitrag { color: #2a9d8f; }
+.badge-poster { color: #e76f51; }
+.badge-demo { color: #8e6cc4; }
+.badge-workshop-paper, .badge-workshopbeitrag { color: #3a86c8; }
+.badge-abstract, .badge-preprint { color: #8d99ae; }
+.badge-research, .badge-forschung { color: #3a86c8; }
+.badge-teaching-sotl, .badge-lehre-sotl { color: #2a9d8f; }
+.badge-outreach, .badge-schulen-und-offentlichkeit { color: #e76f51; }
+.badge-study-information, .badge-studieninformation { color: #8e6cc4; }
