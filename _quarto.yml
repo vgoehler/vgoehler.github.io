@@ -14,10 +14,12 @@ profile:
 website:
   title: "Volker Göhler"
   site-url: https://goehlerit.eu
-  favicon: images/portrait.jpg
+  favicon: images/favicon.png
   search: false
   navbar:
     background: light
+    logo: images/logo.svg
+    logo-alt: "Logo Volker Göhler"
 
 format:
   html:
