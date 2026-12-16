@@ -4,3 +4,4 @@
 /_site_de/
 
 **/*.quarto_ipynb
+/data/de/

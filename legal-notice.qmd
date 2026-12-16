@@ -1,0 +1,19 @@
+---
+title: "Legal notice"
+---
+
+## Information according to § 5 DDG
+
+Volker Göhler  
+c/o Freiberg University of Mining and Technology  
+Institute of Computer Science  
+Bernhard-von-Cotta-Str. 2  
+09599 Freiberg, Germany
+
+## Contact
+
+Phone: +49 3731 39-3113  
+Email: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)
+
+This is a private website of Volker Göhler and not a website of Freiberg University of Mining and Technology.
+The German [Impressum](/de/impressum.html) is the legally binding version.

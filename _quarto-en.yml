@@ -5,6 +5,7 @@ project:
     - publications.qmd
     - talks.qmd
     - teaching.qmd
+    - legal-notice.qmd
 
 lang: en
 
@@ -26,3 +27,6 @@ website:
         text: Deutsch
   page-footer:
     left: "© Volker Göhler"
+    right:
+      - href: legal-notice.qmd
+        text: Legal notice

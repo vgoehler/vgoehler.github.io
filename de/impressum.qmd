@@ -1,0 +1,18 @@
+---
+title: "Impressum"
+---
+
+## Angaben gemäß § 5 DDG
+
+Volker Göhler  
+c/o TU Bergakademie Freiberg  
+Institut für Informatik  
+Bernhard-von-Cotta-Str. 2  
+09599 Freiberg
+
+## Kontakt
+
+Telefon: +49 3731 39-3113  
+E-Mail: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)
+
+Diese Website ist ein privates Angebot von Volker Göhler und kein Angebot der TU Bergakademie Freiberg.

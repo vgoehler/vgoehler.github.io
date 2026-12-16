@@ -6,6 +6,7 @@ project:
     - de/publikationen.qmd
     - de/vortraege.qmd
     - de/lehre.qmd
+    - de/impressum.qmd
 
 
 website:
@@ -26,3 +27,6 @@ website:
         text: English
   page-footer:
     left: "© Volker Göhler"
+    right:
+      - href: de/impressum.qmd
+        text: Impressum

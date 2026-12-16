@@ -19,6 +19,7 @@
 
 - title: "AI Literacy für Softwareentwickler:innen: Softwareentwicklung mit KI-Unterstützung, ein Experiment"
   date: 2026-05-21
+  description: "Vorlesung Softwareentwicklung, TU Bergakademie Freiberg"
   categories: [Teaching & SoTL]
 
 - title: "Generative KI"
@@ -101,13 +102,9 @@
   description: "Informationsveranstaltung, Institut für Informatik"
   categories: [Study information]
 
-- title: "Concept Maps: A Journey in Teaching"
-  date: 2024-04-30
-  categories: [Teaching & SoTL]
-
 - title: "Neuronale Netze"
   date: 2024-04-25
-  description: "Girls' Day, TU Bergakademie Freiberg"
+  description: "Girls' Day, RoboLab, TU Bergakademie Freiberg"
   categories: [Outreach]
 
 - title: "Künstliche Intelligenz"
@@ -119,10 +116,6 @@
   date: 2023-11-16
   description: "Poster, Kreidezeit 2023, Kaiserslautern"
   categories: [Teaching & SoTL]
-
-- title: "Emotion Intent Evoking System (EIES): Using Colour and Sound to Communicate Emotion Intent for Social Robotics"
-  date: 2023-11-08
-  categories: [Research]
 
 - title: "Künstliche Intelligenz"
   date: 2023-08-17
@@ -136,7 +129,8 @@
 
 - title: "Aktuelle Entwicklungen in künstlicher Intelligenz"
   date: 2022-11-09
-  categories: [Outreach]
+  description: "Vorlesung Künstliche Intelligenz, TU Bergakademie Freiberg"
+  categories: [Teaching & SoTL]
 
 - title: "Aktivierung von Student:innen zur Datenerfassung in Lehrveranstaltungen"
   date: 2022-11-08
@@ -150,6 +144,7 @@
 
 - title: "Scrum: Agile Software Development"
   date: 2022-05-18
+  description: "Vorlesung Künstliche Intelligenz, TU Bergakademie Freiberg"
   categories: [Teaching & SoTL]
 
 - title: "Künstliche Intelligenz und Datenbanken"

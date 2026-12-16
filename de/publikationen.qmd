@@ -1,7 +1,7 @@
 ---
 title: "Publikationen"
 listing:
-  contents: ../data/publications.yml
+  contents: ../data/de/publications.yml
   type: default
   fields: [date, title, author, description, categories]
   date-format: "YYYY"
