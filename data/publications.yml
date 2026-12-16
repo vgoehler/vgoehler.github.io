@@ -1,0 +1,133 @@
+# Publication list, shared by the English and German pages.
+# Fields: title, author (list), date (sorts the list, only the year is shown),
+# description (venue), categories, path (DOI or other link, optional).
+
+- title: "User Experience Competency Domain: IT2027 Community Input"
+  author: [Volker Göhler, Roxane Koitz-Hristov, Omar El-Gayar]
+  date: 2026-11-12
+  description: "SIGCITE '26, Wilmington, NC, USA. ACM"
+  categories: [Poster]
+  path: https://doi.org/10.1145/3857770.3858299
+
+- title: "Data Competency Domain: IT2027 Community Input"
+  author: [Svetlana Peltsverger, Volker Göhler]
+  date: 2026-11-12
+  description: "SIGCITE '26, Wilmington, NC, USA. ACM"
+  categories: [Poster]
+
+- title: "LiaScript as an AI-Ready Authoring Format: Comparing Skill-Based and Agentic Course Generation"
+  author: [André Dietrich, Jihad Hyadi, Ines Aubel, Volker Göhler, Hilke Domsch, Sebastian Zug]
+  date: 2026-09-15
+  description: "DELFI 2026. Gesellschaft für Informatik"
+  categories: [Demo]
+  path: https://doi.org/10.18420/delfi2026_53
+
+- title: "Integrating AI Agents and Repository Systems in Software Development Education"
+  author: [Volker Göhler, Simon Hörtzsch, Sebastian Zug, Anja Hawlitschek]
+  date: 2026-09-15
+  description: "DELFI 2026. Gesellschaft für Informatik"
+  categories: [Poster]
+  path: https://doi.org/10.18420/delfi2026_33
+
+- title: "Designed but Not Used? A Feature Adoption Analysis of LiaScript Courses"
+  author: [Sebastian Zug, André Dietrich, Ines Aubel, Martin Lommatzsch, Volker Göhler]
+  date: 2026-09-14
+  description: "DELFI 2026. Gesellschaft für Informatik"
+  categories: [Conference paper]
+  path: https://doi.org/10.18420/delfi2026_17
+
+- title: "Facing Danger Head-On: Eye Tracking-Supported Visualizations for Cyclists to Improve Traffic Awareness at Intersections"
+  author: [Volker Göhler, Felix Heisel, Florian Eberhard Schierz, Bastian Pfleging]
+  date: 2026-06-01
+  description: "PerDis '26, 10th ACM International Symposium on Pervasive Displays. ACM"
+  categories: [Conference paper]
+  path: https://doi.org/10.1145/3797993.3798024
+
+- title: "Beyond the Drop-Off: AI-Driven Communication Strategies for Mobile Delivery Robots"
+  author: [Volker Göhler, Felix Heisel, Bastian Pfleging]
+  date: 2026-04-13
+  description: "3rd InterAI Workshop: Interactive AI for Human-Centered Robotics at ACM CHI 2026"
+  categories: [Workshop paper]
+
+- title: "Critical or Confident? AI Literacy and Student–AI Collaboration in Higher Education"
+  author: [Volker Göhler]
+  date: 2025-11-06
+  description: "SIGCITE '25, 26th Annual ACM Conference on Cybersecurity and Information Technology Education. ACM"
+  categories: [Conference paper]
+  path: https://doi.org/10.1145/3769694.3771145
+
+- title: "Enhancing Vocational Education through AI-driven Learning and Competence Assessment: The DiAgnostiK Project"
+  author: [Volker Göhler, Sebastian Zug, Hilke Domsch]
+  date: 2025-09-08
+  description: "DELFI 2025. Gesellschaft für Informatik"
+  categories: [Poster]
+  path: https://doi.org/10.18420/delfi2025_27
+
+- title: "LEGAS – Fachübergreifendes Lernspiel mit Generativer KI zum wissenschaftlichen Schreiben"
+  author: [Volker Göhler, Stefanie Gerstenberger, Gesine Wegner, Paul Goldmann, Juliane Grahl, Kai E. Wünsche, Sarah Aragon-Hahner]
+  date: 2025-09-07
+  description: "DELFI 2025 Workshops. Gesellschaft für Informatik"
+  categories: [Workshop paper]
+  path: https://doi.org/10.18420/delfiws2025_03
+
+- title: "The Last Meter of the Last Mile: Ideas of Human-Like Handover Options for Delivery Robots"
+  author: [Volker Göhler, Felix Heisel]
+  date: 2024-12-01
+  description: "Workshop on Social Robots at MUM 2024, Stockholm"
+  categories: [Workshop paper]
+  path: https://doi.org/10.6084/m9.figshare.28060541
+
+- title: "Empathy-Inspired AI: Developing an Affective Computation Model via the Perception Action Framework"
+  author: [Volker Göhler]
+  date: 2024-12-01
+  description: "Workshop on Social Robots at MUM 2024, Stockholm"
+  categories: [Workshop paper]
+  path: https://doi.org/10.6084/m9.figshare.28060499.v1
+
+- title: "EduSenseAI: AI-Powered Attention and Emotion Analysis for Digital Education"
+  author: [Bastian Hübler, Volker Göhler]
+  date: 2024-11-11
+  description: "ICERI 2024, Seville. IATED"
+  categories: [Conference paper]
+  path: https://doi.org/10.21125/iceri.2024.1550
+
+- title: "Analyzing Concept Maps in Computer Science Education: An Unsupervised Learning Approach with Graph Neural Networks"
+  author: [Volker Göhler, Garima Yadav]
+  date: 2024-10-10
+  description: "SIGITE '24, 25th Annual Conference on Information Technology Education. ACM"
+  categories: [Conference paper]
+  path: https://doi.org/10.1145/3686852.3687071
+
+- title: "Graph Convolutional Network-Based Analysis of Concept Maps in a Multidisciplinary Classroom"
+  author: [Volker Göhler]
+  date: 2024-06-07
+  description: "8th Freiberg PhD Conference"
+  categories: [Poster]
+
+- title: "Enhancing Learning and Reflection in Computer Science Education through Concept Maps"
+  author: [Volker Göhler, Lisann Elbe]
+  date: 2023-11-13
+  description: "ICERI 2023, Seville. IATED"
+  categories: [Conference paper]
+  path: https://doi.org/10.21125/iceri.2023.0958
+
+- title: "Emotion Intent Evoking System (EIES): Using Colour and Sound to Communicate Emotion Intent for Social Robotics"
+  author: [Volker Göhler, Sherry Robinson]
+  date: 2023-09-03
+  description: "Mensch und Computer 2023, Workshop proceedings. Gesellschaft für Informatik"
+  categories: [Workshop paper]
+  path: https://doi.org/10.18420/muc2023-mci-ws17-391
+
+- title: "Group Work 2.0: Interactive Group Work in Serious Gaming Environments"
+  author: [Volker Göhler, Stefanie Walter]
+  date: 2023-07-03
+  description: "EDULEARN 2023, Palma. IATED"
+  categories: [Abstract]
+  path: https://doi.org/10.21125/edulearn.2023.2056
+
+- title: "A Model for Empathic Response in Artificial Systems"
+  author: [Volker Göhler]
+  date: 2023-06-09
+  description: "Talk at the 7th Freiberg PhD Conference, preprint on ResearchGate"
+  categories: [Abstract, Preprint]
+  path: https://doi.org/10.13140/RG.2.2.25562.56005

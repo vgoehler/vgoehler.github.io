@@ -1,0 +1,28 @@
+project:
+  output-dir: _site_de
+  render:
+    - de/index.qmd
+    - de/forschung.qmd
+    - de/publikationen.qmd
+    - de/vortraege.qmd
+    - de/lehre.qmd
+
+
+website:
+  navbar:
+    left:
+      - href: de/index.qmd
+        text: Start
+      - href: de/forschung.qmd
+        text: Forschung
+      - href: de/publikationen.qmd
+        text: Publikationen
+      - href: de/vortraege.qmd
+        text: Vorträge
+      - href: de/lehre.qmd
+        text: Lehre
+    right:
+      - href: /
+        text: English
+  page-footer:
+    left: "© Volker Göhler"

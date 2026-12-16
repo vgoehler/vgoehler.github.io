@@ -1,0 +1,16 @@
+---
+title: "Vorträge und Outreach"
+listing:
+  contents: ../data/talks.yml
+  type: default
+  fields: [date, title, description, categories]
+  date-format: "MMMM YYYY"
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: true
+  categories: true
+  page-size: 100
+  feed: false
+---
+
+Vorträge, Workshops und Veranstaltungen für Schülerinnen und Schüler.

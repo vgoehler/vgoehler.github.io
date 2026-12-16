@@ -1,43 +1,30 @@
-# vgoehler.github.io
+# goehlerit.eu
 
-My personal website built with [Quarto](https://quarto.org/).
+Personal academic homepage of Volker Göhler, built with [Quarto](https://quarto.org/) and served by GitHub Pages at https://goehlerit.eu.
 
-## Setup
+## Layout
 
-This repository is configured to automatically build and deploy a Quarto website using GitHub Actions.
+| Path | Content |
+|---|---|
+| `index.qmd`, `research.qmd`, `publications.qmd`, `talks.qmd`, `teaching.qmd` | English pages |
+| `de/` | German pages (`index`, `forschung`, `publikationen`, `vortraege`, `lehre`) |
+| `data/publications.yml` | Publication list, used by both languages |
+| `data/talks.yml` | Talks and outreach, used by both languages |
+| `images/` | Portrait |
+| `_quarto.yml` | Shared settings |
+| `_quarto-en.yml`, `_quarto-de.yml` | Language profiles with navbar and page list |
+| `CNAME` | Custom domain, copied to `docs/` on every render |
 
-### How It Works
-
-1. Edit the `.qmd` files (Quarto Markdown) to update content
-2. Push changes to the repository
-3. GitHub Actions automatically builds the site using Quarto
-4. The built website is committed to the `docs/` directory
-5. GitHub Pages serves the site from the `docs/` directory
-
-### Configuration
-
-- `_quarto.yml` - Main Quarto configuration file
-- `index.qmd` - Home page content
-- `about.qmd` - About page content
-- `.github/workflows/quarto-publish.yml` - GitHub Actions workflow
-
-### GitHub Pages Setup
-
-To enable GitHub Pages:
-
-1. Go to repository Settings → Pages
-2. Under "Source", select "Deploy from a branch"
-3. Select the branch (main or your working branch) and `/docs` folder
-4. Click Save
-
-The site will be available at: https://vgoehler.github.io/
-
-### Local Development
-
-To build the site locally:
+## Building
 
 ```bash
-quarto render
+./render.sh
 ```
 
-This will generate the site in the `docs/` directory.
+Quarto clears `docs/` on every full render, so the English profile renders into `docs/`, the German profile into `_site_de/`, and the script copies `_site_de/de/` to `docs/de/`.
+The GitHub Actions workflow runs the same script on every push to `main` and commits `docs/`.
+
+## Adding a publication or talk
+
+Add an entry to `data/publications.yml` or `data/talks.yml`.
+The `date` sorts the list, `categories` feed the filter on the right.

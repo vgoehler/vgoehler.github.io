@@ -1,21 +1,26 @@
+# Shared settings. The language profiles add navbar and pages:
+#   _quarto-en.yml  English pages at the root, rendered into docs/
+#   _quarto-de.yml  German pages in de/, rendered into _site_de/ and copied
+#                   to docs/de/ by render.sh
 project:
   type: website
   output-dir: docs
   resources:
-    - CNAME
+    - /CNAME
+
+profile:
+  default: en
 
 website:
-  title: "vgoehler.github.io"
+  title: "Volker Göhler"
+  site-url: https://goehlerit.eu
+  favicon: images/portrait.jpg
+  search: false
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
-      - publications.qmd
-      - contact.qmd
+    background: light
 
 format:
   html:
     theme: cosmo
     css: styles.css
-    toc: true
+    toc: false

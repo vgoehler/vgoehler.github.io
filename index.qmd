@@ -1,15 +1,48 @@
 ---
-title: "Welcome"
+title: "Volker Göhler"
+subtitle: "Lecturer in Computer Science"
+image: images/portrait.jpg
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: rounded
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:volker.goehler@informatik.tu-freiberg.de
+    - icon: person-vcard
+      text: ORCID
+      href: https://orcid.org/0000-0003-1901-1335
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.de/citations?user=xQ3y250AAAAJ
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Volker-Goehler
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/volker-g%C3%B6hler-737186118/
+    - icon: github
+      text: GitHub
+      href: https://github.com/vgoehler
 ---
 
-# Welcome to My Personal Website
+Volker Göhler is a lecturer in computer science at Freiberg University of Mining and Technology, in the Professorship of Software Technology and Robotics.
+His research covers affective systems, human-robot interaction and AI literacy in computing education.
+He teaches artificial intelligence, database systems, software development and distributed systems, and supervises seminars and theses in these fields.
 
-This is my personal website hosted on GitHub Pages and built with Quarto.
+He co-organises the SoTL-LehrNetzwerk Sachsen, a network of university teachers who study their own teaching.
+From 2022 to 2023 he was a Digital Fellow of the Hochschuldidaktisches Zentrum Sachsen with the project "Digital und doch sozial: Gruppenarbeit 2.0".
 
-## About This Site
+## Contact
 
-This site is automatically built and deployed using GitHub Actions whenever changes are pushed to the repository.
+Freiberg University of Mining and Technology  
+Institute of Computer Science  
+Professorship of Software Technology and Robotics  
+Humboldt-Bau, Room 225  
+Bernhard-von-Cotta-Str. 2  
+09599 Freiberg, Germany
 
-## Getting Started
-
-You can customize this site by editing the `.qmd` files in the repository.
+Phone: +49 3731 39-3113  
+Email: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)  
+University page: [tu-freiberg.de](https://tu-freiberg.de/persoenliche-seite-volker-goehler)

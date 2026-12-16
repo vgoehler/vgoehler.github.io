@@ -1,0 +1,16 @@
+---
+title: "Talks and Outreach"
+listing:
+  contents: data/talks.yml
+  type: default
+  fields: [date, title, description, categories]
+  date-format: "MMMM YYYY"
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: true
+  categories: true
+  page-size: 100
+  feed: false
+---
+
+Talks, workshops and events for school students. Most of them were held in German.

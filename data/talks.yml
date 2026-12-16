@@ -1,0 +1,168 @@
+# Talks, workshops and outreach, shared by the English and German pages.
+# Fields: title, date, description (event and place), categories.
+# Categories: Research, Teaching & SoTL, Outreach (schools and public), Study information.
+
+- title: "Kollegen statt Tutoren: ein Semester Softwareentwicklung mit KI-Agenten im Team"
+  date: 2027-01-27
+  description: "Stand, Tag der Lehre, TU Bergakademie Freiberg"
+  categories: [Teaching & SoTL]
+
+- title: "Human-AI Agency: Was AI Literacy über Bedienkompetenz hinaus braucht"
+  date: 2026-12-04
+  description: "SoTL-Netzwerktreffen Sachsen, Leipzig"
+  categories: [Teaching & SoTL]
+
+- title: "Künstliche Intelligenz"
+  date: 2026-08-13
+  description: "Schüleruniversität, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "AI Literacy für Softwareentwickler:innen: Softwareentwicklung mit KI-Unterstützung, ein Experiment"
+  date: 2026-05-21
+  categories: [Teaching & SoTL]
+
+- title: "Generative KI"
+  date: 2026-02-25
+  description: "Frühjahrsakademie, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Robotik für Grundschulkinder"
+  date: 2025-11-24
+  description: "Schulbesuch in Annaberg-Buchholz, Klassen 1 bis 4"
+  categories: [Outreach]
+
+- title: "Künstliche Intelligenz"
+  date: 2025-08-06
+  description: "Schüleruniversität, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Generative AI: LLM, Bild- und Video-Generierung"
+  date: 2025-06-23
+  description: "Fachkräftesafari Nordsachsen, KI trifft Recruiting"
+  categories: [Outreach]
+
+- title: "Digitale Gruppenarbeit mit Gather.Town"
+  date: 2025-05-07
+  description: "Workshop für Lehrkräfte, Berufliches Schulzentrum"
+  categories: [Teaching & SoTL]
+
+- title: "Data Science und KI"
+  date: 2025-04-03
+  description: "Girls' Day, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Künstliche Intelligenz"
+  date: 2025-03-05
+  description: "Frühjahrsakademie, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Eisbrecher: Auftau-Spiele für eine aktivierende Lernumgebung"
+  date: 2024-12-13
+  description: "Workshop, SoTL-Netzwerktreffen Sachsen, Dresden"
+  categories: [Teaching & SoTL]
+
+- title: "Soziale Robotik und Affective Computing: Die Bedeutung der Emotionsverarbeitung in der Mensch-Roboter-Interaktion"
+  date: 2024-11-28
+  description: "RoboLab, TU Bergakademie Freiberg"
+  categories: [Research]
+
+- title: "Einführung in KI, Maschinelles Lernen und Neuronale Netzwerke"
+  date: 2024-11-27
+  description: "Schülergruppe aus Frankenberg, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Gruppenarbeit 2.0"
+  date: 2024-09-25
+  description: "Stand und Poster, Digital Learning Expo"
+  categories: [Teaching & SoTL]
+
+- title: "Einführung in KI, Maschinelles Lernen und Neuronale Netzwerke"
+  date: 2024-09-13
+  description: "NAWI-Camp, BSZ Eilenburg"
+  categories: [Outreach]
+
+- title: "Künstliche Intelligenz"
+  date: 2024-07-30
+  description: "Schüleruniversität, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Akzeptanz durch empathiegesteuerte Mensch-Roboter-Kommunikation"
+  date: 2024-06-06
+  description: "Fachkolloquium, Berg- und Hüttenmännischer Tag, Freiberg"
+  categories: [Research]
+
+- title: "Soziale Robotik und Affective Computing: Die Bedeutung der Emotionsverarbeitung in der Mensch-Roboter-Interaktion"
+  date: 2024-05-30
+  description: "RoboLab, TU Bergakademie Freiberg"
+  categories: [Research]
+
+- title: "Künstliche Intelligenz und Datenbanken"
+  date: 2024-05-08
+  description: "Informationsveranstaltung, Institut für Informatik"
+  categories: [Study information]
+
+- title: "Concept Maps: A Journey in Teaching"
+  date: 2024-04-30
+  categories: [Teaching & SoTL]
+
+- title: "Neuronale Netze"
+  date: 2024-04-25
+  description: "Girls' Day, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Künstliche Intelligenz"
+  date: 2024-02-28
+  description: "Frühjahrsakademie, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Gather.town: digitale Gruppenarbeit von Morgen?"
+  date: 2023-11-16
+  description: "Poster, Kreidezeit 2023, Kaiserslautern"
+  categories: [Teaching & SoTL]
+
+- title: "Emotion Intent Evoking System (EIES): Using Colour and Sound to Communicate Emotion Intent for Social Robotics"
+  date: 2023-11-08
+  categories: [Research]
+
+- title: "Künstliche Intelligenz"
+  date: 2023-08-17
+  description: "Schüleruniversität, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Digital und doch sozial: Gruppenarbeit 2.0"
+  date: 2022-11-09
+  description: "Fachtag, Hochschuldidaktisches Zentrum Sachsen"
+  categories: [Teaching & SoTL]
+
+- title: "Aktuelle Entwicklungen in künstlicher Intelligenz"
+  date: 2022-11-09
+  categories: [Outreach]
+
+- title: "Aktivierung von Student:innen zur Datenerfassung in Lehrveranstaltungen"
+  date: 2022-11-08
+  description: "Abend des Scheiterns, Fachtag, Hochschuldidaktisches Zentrum Sachsen"
+  categories: [Teaching & SoTL]
+
+- title: "Workshop on Neural Networks and Applications"
+  date: 2022-10-03
+  description: "DigForASP Workshop"
+  categories: [Research]
+
+- title: "Scrum: Agile Software Development"
+  date: 2022-05-18
+  categories: [Teaching & SoTL]
+
+- title: "Künstliche Intelligenz und Datenbanken"
+  date: 2022-05-13
+  description: "Informationsveranstaltung, Institut für Informatik"
+  categories: [Study information]
+
+- title: "KI-Demo"
+  date: 2021-10-19
+  description: "Querbeet-Woche, Schüleruniversität, TU Bergakademie Freiberg"
+  categories: [Outreach]
+
+- title: "Künstliche Intelligenz und Datenbanken"
+  date: 2021-07-08
+  description: "Informationsveranstaltung, Institut für Informatik"
+  categories: [Study information]

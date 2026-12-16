@@ -1,0 +1,26 @@
+---
+title: "Lehre"
+---
+
+## Lehrveranstaltungen
+
+Volker Göhler lehrt in den Informatik-Studiengängen der TU Bergakademie Freiberg in den Gebieten
+
+- Künstliche Intelligenz,
+- Datenbanksysteme,
+- Softwareentwicklung,
+- Verteilte Systeme.
+
+Seit dem Sommersemester 2026 arbeiten die Studierenden in der Softwareentwicklung mit vier KI-Agenten zusammen, die feste Rollen im Team übernehmen: Maintainerin, Reviewerin, Junior-Entwickler und Consultant.
+Über das Semester wechseln Agenten und Studierende die Rollen.
+
+## Abschlussarbeiten und Seminare
+
+Er betreut Seminare sowie Bachelor- und Masterarbeiten in diesen Gebieten.
+Wer ein Thema sucht, kann sich gern per E-Mail melden.
+
+## Hochschuldidaktik
+
+- Hochschuldidaktisches Zertifikat, Hochschuldidaktisches Zentrum Sachsen, 2022
+- Digital Fellow des Hochschuldidaktischen Zentrums Sachsen, 2022 bis 2023
+- Mitorganisator des [SoTL-LehrNetzwerks Sachsen](forschung.qmd#sotl-lehrnetzwerk-sachsen) seit 2024

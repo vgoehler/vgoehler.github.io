@@ -1,1 +1,4 @@
-/* Add custom styles here */
+/* Listing: no image column, compact entries */
+.quarto-listing-default .thumbnail { display: none; }
+.quarto-post .listing-description { font-style: italic; }
+.quarto-post .listing-title { font-size: 1.15rem; }

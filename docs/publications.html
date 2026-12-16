@@ -2,23 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.8.25">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>publications – vgoehler.github.io</title>
+<title>Publications – Volker Göhler</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -31,35 +25,22 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
+<link href="./images/portrait.jpg" rel="icon" type="image/jpeg">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-96e7cdb913fa55cb0816f9e453587b79.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5c52109215b6abe8db0921795176611e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -74,23 +55,83 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">vgoehler.github.io</span>
+    <span class="navbar-title">Volker Göhler</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -100,22 +141,31 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./publications.html" aria-current="page"> 
-<span class="menu-text">publications.html</span></a>
+<span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./contact.html"> 
-<span class="menu-text">contact.html</span></a>
+    <a class="nav-link" href="./talks.html"> 
+<span class="menu-text">Talks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./de/"> 
+<span class="menu-text">Deutsch</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -123,19 +173,523 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(19)</span></div><div class="category" data-category="QWJzdHJhY3Q=">Abstract <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q29uZmVyZW5jZSUyMHBhcGVy">Conference paper <span class="quarto-category-count">(6)</span></div><div class="category" data-category="RGVtbw==">Demo <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UG9zdGVy">Poster <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UHJlcHJpbnQ=">Preprint <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V29ya3Nob3AlMjBwYXBlcg==">Workshop paper <span class="quarto-category-count">(5)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Publications</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Also on <a href="https://orcid.org/0000-0003-1901-1335">ORCID</a> and <a href="https://scholar.google.de/citations?user=xQ3y250AAAAJ">Google Scholar</a>.</p>
 
 
 
 
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="listing-actions-group">
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="UG9zdGVy" data-listing-date-sort="1794438000000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.1145/3857770.3858299" class="no-external">User Experience Competency Domain: IT2027 Community Input</a>
+</h3>
+<div class="listing-categories">
 
+<div class="listing-category" onclick="window.quartoListingCategory('UG9zdGVy'); return false;">Poster</div>
 
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.1145/3857770.3858299" class="no-external">
+<p>SIGCITE ’26, Wilmington, NC, USA. ACM</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.1145/3857770.3858299" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Volker Göhler, Roxane Koitz-Hristov, Omar El-Gayar
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="UG9zdGVy" data-listing-date-sort="1794438000000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="" class="no-external">Data Competency Domain: IT2027 Community Input</a>
+</h3>
+<div class="listing-categories">
 
-</main> <!-- /main -->
+<div class="listing-category" onclick="window.quartoListingCategory('UG9zdGVy'); return false;">Poster</div>
+
+</div>
+<div class="delink listing-description"><a href="" class="no-external">
+<p>SIGCITE ’26, Wilmington, NC, USA. ACM</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Svetlana Peltsverger, Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="RGVtbw==" data-listing-date-sort="1789423200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/delfi2026_53" class="no-external">LiaScript as an AI-Ready Authoring Format: Comparing Skill-Based and Agentic Course Generation</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGVtbw=='); return false;">Demo</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/delfi2026_53" class="no-external">
+<p>DELFI 2026. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/delfi2026_53" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+André Dietrich, Jihad Hyadi, Ines Aubel, Volker Göhler, Hilke Domsch, Sebastian Zug
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="UG9zdGVy" data-listing-date-sort="1789423200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/delfi2026_33" class="no-external">Integrating AI Agents and Repository Systems in Software Development Education</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UG9zdGVy'); return false;">Poster</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/delfi2026_33" class="no-external">
+<p>DELFI 2026. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/delfi2026_33" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Volker Göhler, Simon Hörtzsch, Sebastian Zug, Anja Hawlitschek
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1789336800000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/delfi2026_17" class="no-external">Designed but Not Used? A Feature Adoption Analysis of LiaScript Courses</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/delfi2026_17" class="no-external">
+<p>DELFI 2026. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/delfi2026_17" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Sebastian Zug, André Dietrich, Ines Aubel, Martin Lommatzsch, Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1780264800000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.1145/3797993.3798024" class="no-external">Facing Danger Head-On: Eye Tracking-Supported Visualizations for Cyclists to Improve Traffic Awareness at Intersections</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.1145/3797993.3798024" class="no-external">
+<p>PerDis ’26, 10th ACM International Symposium on Pervasive Displays. ACM</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.1145/3797993.3798024" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Volker Göhler, Felix Heisel, Florian Eberhard Schierz, Bastian Pfleging
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="V29ya3Nob3AlMjBwYXBlcg==" data-listing-date-sort="1776031200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="" class="no-external">Beyond the Drop-Off: AI-Driven Communication Strategies for Mobile Delivery Robots</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3AlMjBwYXBlcg=='); return false;">Workshop paper</div>
+
+</div>
+<div class="delink listing-description"><a href="" class="no-external">
+<p>3rd InterAI Workshop: Interactive AI for Human-Centered Robotics at ACM CHI 2026</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="" class="no-external">
+<div class="listing-date">
+2026
+</div>
+<div class="listing-author">
+Volker Göhler, Felix Heisel, Bastian Pfleging
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1762383600000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.1145/3769694.3771145" class="no-external">Critical or Confident? AI Literacy and Student–AI Collaboration in Higher Education</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.1145/3769694.3771145" class="no-external">
+<p>SIGCITE ’25, 26th Annual ACM Conference on Cybersecurity and Information Technology Education. ACM</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.1145/3769694.3771145" class="no-external">
+<div class="listing-date">
+2025
+</div>
+<div class="listing-author">
+Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="UG9zdGVy" data-listing-date-sort="1757282400000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/delfi2025_27" class="no-external">Enhancing Vocational Education through AI-driven Learning and Competence Assessment: The DiAgnostiK Project</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UG9zdGVy'); return false;">Poster</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/delfi2025_27" class="no-external">
+<p>DELFI 2025. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/delfi2025_27" class="no-external">
+<div class="listing-date">
+2025
+</div>
+<div class="listing-author">
+Volker Göhler, Sebastian Zug, Hilke Domsch
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="V29ya3Nob3AlMjBwYXBlcg==" data-listing-date-sort="1757196000000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/delfiws2025_03" class="no-external">LEGAS – Fachübergreifendes Lernspiel mit Generativer KI zum wissenschaftlichen Schreiben</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3AlMjBwYXBlcg=='); return false;">Workshop paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/delfiws2025_03" class="no-external">
+<p>DELFI 2025 Workshops. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/delfiws2025_03" class="no-external">
+<div class="listing-date">
+2025
+</div>
+<div class="listing-author">
+Volker Göhler, Stefanie Gerstenberger, Gesine Wegner, Paul Goldmann, Juliane Grahl, Kai E. Wünsche, Sarah Aragon-Hahner
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="10" data-categories="V29ya3Nob3AlMjBwYXBlcg==" data-listing-date-sort="1733007600000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.6084/m9.figshare.28060541" class="no-external">The Last Meter of the Last Mile: Ideas of Human-Like Handover Options for Delivery Robots</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3AlMjBwYXBlcg=='); return false;">Workshop paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.6084/m9.figshare.28060541" class="no-external">
+<p>Workshop on Social Robots at MUM 2024, Stockholm</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.6084/m9.figshare.28060541" class="no-external">
+<div class="listing-date">
+2024
+</div>
+<div class="listing-author">
+Volker Göhler, Felix Heisel
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="11" data-categories="V29ya3Nob3AlMjBwYXBlcg==" data-listing-date-sort="1733007600000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.6084/m9.figshare.28060499.v1" class="no-external">Empathy-Inspired AI: Developing an Affective Computation Model via the Perception Action Framework</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3AlMjBwYXBlcg=='); return false;">Workshop paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.6084/m9.figshare.28060499.v1" class="no-external">
+<p>Workshop on Social Robots at MUM 2024, Stockholm</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.6084/m9.figshare.28060499.v1" class="no-external">
+<div class="listing-date">
+2024
+</div>
+<div class="listing-author">
+Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="12" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1731279600000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.21125/iceri.2024.1550" class="no-external">EduSenseAI: AI-Powered Attention and Emotion Analysis for Digital Education</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.21125/iceri.2024.1550" class="no-external">
+<p>ICERI 2024, Seville. IATED</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.21125/iceri.2024.1550" class="no-external">
+<div class="listing-date">
+2024
+</div>
+<div class="listing-author">
+Bastian Hübler, Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="13" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1728511200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.1145/3686852.3687071" class="no-external">Analyzing Concept Maps in Computer Science Education: An Unsupervised Learning Approach with Graph Neural Networks</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.1145/3686852.3687071" class="no-external">
+<p>SIGITE ’24, 25th Annual Conference on Information Technology Education. ACM</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.1145/3686852.3687071" class="no-external">
+<div class="listing-date">
+2024
+</div>
+<div class="listing-author">
+Volker Göhler, Garima Yadav
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="14" data-categories="UG9zdGVy" data-listing-date-sort="1717711200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="" class="no-external">Graph Convolutional Network-Based Analysis of Concept Maps in a Multidisciplinary Classroom</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UG9zdGVy'); return false;">Poster</div>
+
+</div>
+<div class="delink listing-description"><a href="" class="no-external">
+<p>8th Freiberg PhD Conference</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="" class="no-external">
+<div class="listing-date">
+2024
+</div>
+<div class="listing-author">
+Volker Göhler
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="15" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1699830000000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.21125/iceri.2023.0958" class="no-external">Enhancing Learning and Reflection in Computer Science Education through Concept Maps</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZSUyMHBhcGVy'); return false;">Conference paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.21125/iceri.2023.0958" class="no-external">
+<p>ICERI 2023, Seville. IATED</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.21125/iceri.2023.0958" class="no-external">
+<div class="listing-date">
+2023
+</div>
+<div class="listing-author">
+Volker Göhler, Lisann Elbe
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="16" data-categories="V29ya3Nob3AlMjBwYXBlcg==" data-listing-date-sort="1693692000000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.18420/muc2023-mci-ws17-391" class="no-external">Emotion Intent Evoking System (EIES): Using Colour and Sound to Communicate Emotion Intent for Social Robotics</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3AlMjBwYXBlcg=='); return false;">Workshop paper</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.18420/muc2023-mci-ws17-391" class="no-external">
+<p>Mensch und Computer 2023, Workshop proceedings. Gesellschaft für Informatik</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.18420/muc2023-mci-ws17-391" class="no-external">
+<div class="listing-date">
+2023
+</div>
+<div class="listing-author">
+Volker Göhler, Sherry Robinson
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="17" data-categories="QWJzdHJhY3Q=" data-listing-date-sort="1688335200000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.21125/edulearn.2023.2056" class="no-external">Group Work 2.0: Interactive Group Work in Serious Gaming Environments</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWJzdHJhY3Q='); return false;">Abstract</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.21125/edulearn.2023.2056" class="no-external">
+<p>EDULEARN 2023, Palma. IATED</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.21125/edulearn.2023.2056" class="no-external">
+<div class="listing-date">
+2023
+</div>
+<div class="listing-author">
+Volker Göhler, Stefanie Walter
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="18" data-categories="QWJzdHJhY3QlMkNQcmVwcmludA==" data-listing-date-sort="1686261600000">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="https://doi.org/10.13140/RG.2.2.25562.56005" class="no-external">A Model for Empathic Response in Artificial Systems</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWJzdHJhY3Q='); return false;">Abstract</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UHJlcHJpbnQ='); return false;">Preprint</div>
+
+</div>
+<div class="delink listing-description"><a href="https://doi.org/10.13140/RG.2.2.25562.56005" class="no-external">
+<p>Talk at the 7th Freiberg PhD Conference, preprint on ResearchGate</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="https://doi.org/10.13140/RG.2.2.25562.56005" class="no-external">
+<div class="listing-date">
+2023
+</div>
+<div class="listing-author">
+Volker Göhler
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -209,13 +763,12 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/goehlerit\.eu");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -224,69 +777,8 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -300,7 +792,6 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -463,54 +954,44 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -609,10 +1090,20 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
-  </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Volker Göhler</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

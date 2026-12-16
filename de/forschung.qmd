@@ -1,0 +1,35 @@
+---
+title: "Forschung"
+---
+
+## Themen
+
+- **Affektive Systeme.** Computermodelle von Empathie für künstliche Agenten auf Grundlage des Perception-Action Model.
+- **Mensch-Roboter-Interaktion.** Wie soziale Roboter und Lieferroboter Absichten und Emotionen kommunizieren und wie Menschen darauf reagieren.
+- **AI Literacy und Human-AI Agency.** Was Studierende über die Bedienung von KI-Werkzeugen hinaus brauchen und wie ihr Selbstvertrauen mit ihrer tatsächlichen Kompetenz zusammenhängt.
+- **KI in der Lehre.** KI-Agenten in der Softwaretechnik-Ausbildung, von Sprachmodellen erzeugtes Lernmaterial und interaktive Kursformate mit LiaScript.
+
+## Projekte
+
+**DiAgnostiK.**
+KI-gestütztes Lernen und Kompetenzerfassung in der beruflichen Bildung, mit gewerkspezifischen Lernaufgaben, die Sprachmodelle erzeugen.
+[uelu-digital.de](https://uelu-digital.de)
+
+**IT2027.**
+Mitglied der Task Force, die die ACM-Curriculumsempfehlung für die Informationstechnik-Ausbildung schreibt, Leitung der Domäne User Experience.
+
+**LEGAS.**
+Ein fachübergreifendes Lernspiel mit generativer KI zum wissenschaftlichen Schreiben, als Workshop auf der DELFI 2025.
+[legas-workshop.de](https://legas-workshop.de)
+
+**Gruppenarbeit 2.0.**
+Interaktive Gruppenarbeit in virtuellen Räumen, Digital Fellowship des Hochschuldidaktischen Zentrums Sachsen 2022 bis 2023.
+[groupwork-rethought.com](https://www.groupwork-rethought.com/)
+
+## SoTL-LehrNetzwerk Sachsen
+
+Scholarship of Teaching and Learning (SoTL) ist die systematische Untersuchung von Lehre und studentischem Lernen durch die Lehrenden selbst.
+Im SoTL-LehrNetzwerk Sachsen kommen Hochschullehrende aus Sachsen und darüber hinaus zusammen, die ihre eigene Lehre erforschen, in Tandems oder Gruppen an Studien arbeiten und ihre Ergebnisse im Netzwerk diskutieren.
+Volker Göhler hat das Netzwerk 2024 zusammen mit Paul Goldmann (Westsächsische Hochschule Zwickau) und Isabelle-Christine Panreck (katho NRW) neu gestartet.
+Seitdem organisieren sie ein jährliches Netzwerktreffen: 2024 in Dresden, 2025 und 2026 in Leipzig.
+[Programm des Treffens 2026](https://tu-freiberg.de/soro/events/sotl2026)

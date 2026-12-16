@@ -1,0 +1,28 @@
+project:
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - talks.qmd
+    - teaching.qmd
+
+lang: en
+
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+    right:
+      - href: /de/
+        text: Deutsch
+  page-footer:
+    left: "© Volker Göhler"

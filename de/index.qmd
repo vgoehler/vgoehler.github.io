@@ -1,0 +1,48 @@
+---
+title: "Volker Göhler"
+subtitle: "Dozent für Informatik"
+image: ../images/portrait.jpg
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: rounded
+  links:
+    - icon: envelope
+      text: E-Mail
+      href: mailto:volker.goehler@informatik.tu-freiberg.de
+    - icon: person-vcard
+      text: ORCID
+      href: https://orcid.org/0000-0003-1901-1335
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.de/citations?user=xQ3y250AAAAJ
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Volker-Goehler
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/volker-g%C3%B6hler-737186118/
+    - icon: github
+      text: GitHub
+      href: https://github.com/vgoehler
+---
+
+Volker Göhler ist Dozent an der TU Bergakademie Freiberg in der Professur für Softwaretechnologie und Robotik.
+Er forscht zu affektiven Systemen, Mensch-Roboter-Interaktion und AI Literacy in der Informatiklehre.
+Er lehrt Künstliche Intelligenz, Datenbanksysteme, Softwareentwicklung und Verteilte Systeme und betreut Seminare und Abschlussarbeiten in diesen Gebieten.
+
+Er organisiert das SoTL-LehrNetzwerk Sachsen mit, ein Netzwerk von Hochschullehrenden, die ihre eigene Lehre erforschen.
+Von 2022 bis 2023 war er Digital Fellow des Hochschuldidaktischen Zentrums Sachsen mit dem Projekt „Digital und doch sozial: Gruppenarbeit 2.0“.
+
+## Kontakt
+
+TU Bergakademie Freiberg  
+Institut für Informatik  
+Professur für Softwaretechnologie und Robotik  
+Humboldt-Bau, Raum 225  
+Bernhard-von-Cotta-Str. 2  
+09599 Freiberg
+
+Telefon: +49 3731 39-3113  
+E-Mail: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)  
+Seite an der Universität: [tu-freiberg.de](https://tu-freiberg.de/persoenliche-seite-volker-goehler)
