@@ -17,13 +17,22 @@ website:
   favicon: images/favicon.png
   search: false
   navbar:
-    background: light
-    logo: images/logo.svg
-    logo-alt: "Logo Volker Göhler"
+    logo:
+      light:
+        path: images/logo.svg
+        alt: "Logo Volker Göhler"
+      dark:
+        path: images/logo-dark.svg
+        alt: "Logo Volker Göhler"
 
 format:
   html:
-    theme: [cosmo, theme.scss]
+    # light and dark theme, the navbar gets a toggle and the first visit
+    # follows the visitor's system setting
+    theme:
+      light: [cosmo, theme.scss, theme-light.scss]
+      dark: [darkly, theme.scss]
+    respect-user-color-scheme: true
     css: styles.css
     # no math on the site, and MathJax would be loaded from a CDN
     html-math-method: plain
