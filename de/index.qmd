@@ -36,13 +36,48 @@ Von 2022 bis 2023 war er Digital Fellow des Hochschuldidaktischen Zentrums Sachs
 
 ## Kontakt
 
-TU Bergakademie Freiberg  
+::: {.contact-card}
+::: {.contact-item}
+[]{.bi .bi-building aria-hidden="true"}
+
+::: {.contact-text}
+**TU Bergakademie Freiberg**  
 Institut für Informatik  
-Professur für Softwaretechnologie und Robotik  
+Professur für Softwaretechnologie und Robotik
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-geo-alt aria-hidden="true"}
+
+::: {.contact-text}
 Humboldt-Bau, Raum 225  
 Bernhard-von-Cotta-Str. 2  
 09599 Freiberg
+:::
+:::
 
-Telefon: +49 3731 39-3113  
-E-Mail: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)  
-Seite an der Universität: [tu-freiberg.de](https://tu-freiberg.de/persoenliche-seite-volker-goehler)
+::: {.contact-item}
+[]{.bi .bi-telephone aria-hidden="true"}
+
+::: {.contact-text}
+[+49 3731 39-3113](tel:+493731393113)
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-envelope aria-hidden="true"}
+
+::: {.contact-text}
+[volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-globe aria-hidden="true"}
+
+::: {.contact-text}
+[Seite an der Universität](https://tu-freiberg.de/persoenliche-seite-volker-goehler)
+:::
+:::
+:::

@@ -36,13 +36,48 @@ From 2022 to 2023 he was a Digital Fellow of the Hochschuldidaktisches Zentrum S
 
 ## Contact
 
-Freiberg University of Mining and Technology  
+::: {.contact-card}
+::: {.contact-item}
+[]{.bi .bi-building aria-hidden="true"}
+
+::: {.contact-text}
+**Freiberg University of Mining and Technology**  
 Institute of Computer Science  
-Professorship of Software Technology and Robotics  
+Professorship of Software Technology and Robotics
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-geo-alt aria-hidden="true"}
+
+::: {.contact-text}
 Humboldt-Bau, Room 225  
 Bernhard-von-Cotta-Str. 2  
 09599 Freiberg, Germany
+:::
+:::
 
-Phone: +49 3731 39-3113  
-Email: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)  
-University page: [tu-freiberg.de](https://tu-freiberg.de/persoenliche-seite-volker-goehler)
+::: {.contact-item}
+[]{.bi .bi-telephone aria-hidden="true"}
+
+::: {.contact-text}
+[+49 3731 39-3113](tel:+493731393113)
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-envelope aria-hidden="true"}
+
+::: {.contact-text}
+[volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)
+:::
+:::
+
+::: {.contact-item}
+[]{.bi .bi-globe aria-hidden="true"}
+
+::: {.contact-text}
+[University page](https://tu-freiberg.de/persoenliche-seite-volker-goehler)
+:::
+:::
+:::
