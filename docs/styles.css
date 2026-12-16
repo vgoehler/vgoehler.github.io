@@ -26,3 +26,10 @@
   line-height: 1.5;
 }
 .contact-text p { margin: 0; }
+
+/* Mark the navbar entry of the current page */
+.navbar .nav-link.active .menu-text {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45em;
+}
