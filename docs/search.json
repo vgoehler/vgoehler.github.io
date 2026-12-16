@@ -1,5 +1,19 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This is my personal website built with Quarto.\nFeel free to explore and learn more about my work and interests."
+  },
+  {
+    "objectID": "about.html#about-me",
+    "href": "about.html#about-me",
+    "title": "About",
+    "section": "",
+    "text": "This is my personal website built with Quarto.\nFeel free to explore and learn more about my work and interests."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Welcome",
@@ -19,19 +33,5 @@
     "title": "Welcome",
     "section": "",
     "text": "You can customize this site by editing the .qmd files in the repository."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "This is my personal website built with Quarto.\nFeel free to explore and learn more about my work and interests."
-  },
-  {
-    "objectID": "about.html#about-me",
-    "href": "about.html#about-me",
-    "title": "About",
-    "section": "",
-    "text": "This is my personal website built with Quarto.\nFeel free to explore and learn more about my work and interests."
   }
 ]
