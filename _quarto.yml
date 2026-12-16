@@ -19,7 +19,7 @@ website:
   navbar:
     logo:
       light:
-        path: images/logo.svg
+        path: images/logo-dark.svg
         alt: "Logo Volker Göhler"
       dark:
         path: images/logo-dark.svg
@@ -30,7 +30,7 @@ format:
     # light and dark theme, the navbar gets a toggle and the first visit
     # follows the visitor's system setting
     theme:
-      light: [cosmo, theme.scss, theme-light.scss]
+      light: [flatly, theme.scss]
       dark: [darkly, theme.scss]
     respect-user-color-scheme: true
     css: styles.css
