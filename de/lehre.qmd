@@ -4,23 +4,78 @@ title: "Lehre"
 
 ## Lehrveranstaltungen
 
-Volker Göhler lehrt in den Informatik-Studiengängen der TU Bergakademie Freiberg in den Gebieten
+Volker Göhler lehrt in den Informatik-Studiengängen der TU Bergakademie Freiberg.
 
-- Künstliche Intelligenz,
-- Datenbanksysteme,
-- Softwareentwicklung,
-- Verteilte Systeme.
+::: {.grid}
 
-Seit dem Sommersemester 2026 arbeiten die Studierenden in der Softwareentwicklung mit vier KI-Agenten zusammen, die feste Rollen im Team übernehmen: Maintainerin, Reviewerin, Junior-Entwickler und Consultant.
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-cpu .feature-icon aria-hidden="true"}
+[Künstliche Intelligenz]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-database .feature-icon aria-hidden="true"}
+[Daten­bank­systeme]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-code-slash .feature-icon aria-hidden="true"}
+[Software­entwicklung]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-hdd-network .feature-icon aria-hidden="true"}
+[Verteilte Systeme]{.feature-title}
+:::
+:::
+
+:::
+
+## KI-Agenten in der Softwareentwicklung
+
+::: {.highlight-box}
+Seit dem Sommersemester 2026 arbeiten die Studierenden in der Softwareentwicklung mit vier KI-Agenten zusammen, die feste Rollen im Team übernehmen.
 Über das Semester wechseln Agenten und Studierende die Rollen.
+
+::: {.role-row}
+[[]{.bi .bi-shield-check aria-hidden="true"} Maintainerin]{.role-chip}
+[[]{.bi .bi-search aria-hidden="true"} Reviewerin]{.role-chip}
+[[]{.bi .bi-code aria-hidden="true"} Junior-Entwickler]{.role-chip}
+[[]{.bi .bi-chat-dots aria-hidden="true"} Consultant]{.role-chip}
+:::
+:::
 
 ## Abschlussarbeiten und Seminare
 
-Er betreut Seminare sowie Bachelor- und Masterarbeiten in diesen Gebieten.
-Wer ein Thema sucht, kann sich gern per E-Mail melden.
+::: {.highlight-box .cta-box}
+Er betreut Seminare sowie Bachelor- und Masterarbeiten in Künstlicher Intelligenz, Datenbanksystemen, Softwareentwicklung und Verteilten Systemen.
+Wer ein Thema sucht, kann sich gern melden.
+
+[[]{.bi .bi-envelope aria-hidden="true"} Nach einem Thema fragen](mailto:volker.goehler@informatik.tu-freiberg.de){.btn .btn-primary .btn-sm}
+:::
 
 ## Hochschuldidaktik
 
-- Sächsisches Hochschuldidaktik-Zertifikat (240 Arbeitseinheiten), Hochschuldidaktisches Zentrum Sachsen, 2022
-- Digital Fellow des Hochschuldidaktischen Zentrums Sachsen, 2022 bis 2023
-- Mitorganisator des [SoTL-LehrNetzwerks Sachsen](forschung.qmd#sotl-lehrnetzwerk-sachsen) seit 2024
+::: {.vertical-timeline}
+::: {.vt-item}
+[2022]{.vt-year}
+Sächsisches Hochschuldidaktik-Zertifikat (240 Arbeitseinheiten), Hochschuldidaktisches Zentrum Sachsen
+:::
+
+::: {.vt-item}
+[2022 bis 2023]{.vt-year}
+Digital Fellow des Hochschuldidaktischen Zentrums Sachsen
+:::
+
+::: {.vt-item}
+[seit 2024]{.vt-year}
+Mitorganisator des [SoTL-LehrNetzwerks Sachsen](forschung.qmd#sotl-lehrnetzwerk-sachsen)
+:::
+:::

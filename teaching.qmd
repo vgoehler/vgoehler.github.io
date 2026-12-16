@@ -4,23 +4,78 @@ title: "Teaching"
 
 ## Courses
 
-Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology, in the areas of
+Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology.
 
-- artificial intelligence,
-- database systems,
-- software development,
-- distributed systems.
+::: {.grid}
 
-Since the summer semester 2026, students in software development work with four AI agents that hold fixed roles in their team: maintainer, reviewer, junior developer and consultant.
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-cpu .feature-icon aria-hidden="true"}
+[Artificial intelligence]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-database .feature-icon aria-hidden="true"}
+[Database systems]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-code-slash .feature-icon aria-hidden="true"}
+[Software development]{.feature-title}
+:::
+:::
+
+::: {.g-col-12 .g-col-sm-6 .g-col-lg-3}
+::: {.feature-card .compact}
+[]{.bi .bi-hdd-network .feature-icon aria-hidden="true"}
+[Distributed systems]{.feature-title}
+:::
+:::
+
+:::
+
+## AI agents in the software development course
+
+::: {.highlight-box}
+Since the summer semester 2026, students in software development work with four AI agents that hold fixed roles in their team.
 Over the semester, agents and students swap roles.
+
+::: {.role-row}
+[[]{.bi .bi-shield-check aria-hidden="true"} Maintainer]{.role-chip}
+[[]{.bi .bi-search aria-hidden="true"} Reviewer]{.role-chip}
+[[]{.bi .bi-code aria-hidden="true"} Junior developer]{.role-chip}
+[[]{.bi .bi-chat-dots aria-hidden="true"} Consultant]{.role-chip}
+:::
+:::
 
 ## Theses and seminars
 
-He supervises seminars as well as bachelor's and master's theses in these fields.
-Students looking for a topic are welcome to get in touch by email.
+::: {.highlight-box .cta-box}
+He supervises seminars as well as bachelor's and master's theses in artificial intelligence, database systems, software development and distributed systems.
+Students looking for a topic are welcome to get in touch.
+
+[[]{.bi .bi-envelope aria-hidden="true"} Ask about a thesis topic](mailto:volker.goehler@informatik.tu-freiberg.de){.btn .btn-primary .btn-sm}
+:::
 
 ## Teaching development
 
-- Sächsisches Hochschuldidaktik-Zertifikat (certificate programme in higher education teaching, 240 work units), Hochschuldidaktisches Zentrum Sachsen, 2022
-- Digital Fellow of the Hochschuldidaktisches Zentrum Sachsen, 2022 to 2023
-- Co-organiser of the [SoTL-LehrNetzwerk Sachsen](research.qmd#sotl-lehrnetzwerk-sachsen) since 2024
+::: {.vertical-timeline}
+::: {.vt-item}
+[2022]{.vt-year}
+Sächsisches Hochschuldidaktik-Zertifikat (certificate programme in higher education teaching, 240 work units), Hochschuldidaktisches Zentrum Sachsen
+:::
+
+::: {.vt-item}
+[2022 to 2023]{.vt-year}
+Digital Fellow of the Hochschuldidaktisches Zentrum Sachsen
+:::
+
+::: {.vt-item}
+[since 2024]{.vt-year}
+Co-organiser of the [SoTL-LehrNetzwerk Sachsen](research.qmd#sotl-lehrnetzwerk-sachsen)
+:::
+:::

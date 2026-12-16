@@ -53,28 +53,35 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology, in the areas of\n\nartificial intelligence,\ndatabase systems,\nsoftware development,\ndistributed systems.\n\nSince the summer semester 2026, students in software development work with four AI agents that hold fixed roles in their team: maintainer, reviewer, junior developer and consultant. Over the semester, agents and students swap roles."
+    "text": "Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology.\n\n\n\n Artificial intelligence\n\n\n\n\n Database systems\n\n\n\n\n Software development\n\n\n\n\n Distributed systems"
   },
   {
     "objectID": "teaching.html#courses",
     "href": "teaching.html#courses",
     "title": "Teaching",
     "section": "",
-    "text": "Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology, in the areas of\n\nartificial intelligence,\ndatabase systems,\nsoftware development,\ndistributed systems.\n\nSince the summer semester 2026, students in software development work with four AI agents that hold fixed roles in their team: maintainer, reviewer, junior developer and consultant. Over the semester, agents and students swap roles."
+    "text": "Volker Göhler teaches in the computer science programmes at Freiberg University of Mining and Technology.\n\n\n\n Artificial intelligence\n\n\n\n\n Database systems\n\n\n\n\n Software development\n\n\n\n\n Distributed systems"
+  },
+  {
+    "objectID": "teaching.html#ai-agents-in-the-software-development-course",
+    "href": "teaching.html#ai-agents-in-the-software-development-course",
+    "title": "Teaching",
+    "section": "AI agents in the software development course",
+    "text": "AI agents in the software development course\n\nSince the summer semester 2026, students in software development work with four AI agents that hold fixed roles in their team. Over the semester, agents and students swap roles.\n\n Maintainer  Reviewer  Junior developer  Consultant"
   },
   {
     "objectID": "teaching.html#theses-and-seminars",
     "href": "teaching.html#theses-and-seminars",
     "title": "Teaching",
     "section": "Theses and seminars",
-    "text": "Theses and seminars\nHe supervises seminars as well as bachelor’s and master’s theses in these fields. Students looking for a topic are welcome to get in touch by email."
+    "text": "Theses and seminars\n\nHe supervises seminars as well as bachelor’s and master’s theses in artificial intelligence, database systems, software development and distributed systems. Students looking for a topic are welcome to get in touch.\n Ask about a thesis topic"
   },
   {
     "objectID": "teaching.html#teaching-development",
     "href": "teaching.html#teaching-development",
     "title": "Teaching",
     "section": "Teaching development",
-    "text": "Teaching development\n\nSächsisches Hochschuldidaktik-Zertifikat (certificate programme in higher education teaching, 240 work units), Hochschuldidaktisches Zentrum Sachsen, 2022\nDigital Fellow of the Hochschuldidaktisches Zentrum Sachsen, 2022 to 2023\nCo-organiser of the SoTL-LehrNetzwerk Sachsen since 2024"
+    "text": "Teaching development\n\n\n2022 Sächsisches Hochschuldidaktik-Zertifikat (certificate programme in higher education teaching, 240 work units), Hochschuldidaktisches Zentrum Sachsen\n\n\n2022 to 2023 Digital Fellow of the Hochschuldidaktisches Zentrum Sachsen\n\n\nsince 2024 Co-organiser of the SoTL-LehrNetzwerk Sachsen"
   },
   {
     "objectID": "publications.html",
@@ -102,28 +109,28 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Affective systems. Computational models of empathy for artificial agents, based on the Perception-Action Model.\nHuman-robot interaction. How social and delivery robots communicate intent and emotion, and how people respond to them.\nAI literacy and Human-AI Agency. What students need beyond operating AI tools, and how their confidence relates to their actual competence.\nAI in teaching. AI agents in software engineering education, LLM-generated learning material and interactive course formats with LiaScript."
+    "text": "Affective systems\nComputational models of empathy for artificial agents, based on the Perception-Action Model.\n\n\n\n\n Human-robot interaction\nHow social and delivery robots communicate intent and emotion, and how people respond to them.\n\n\n\n\n AI literacy and Human-AI Agency\nWhat students need beyond operating AI tools, and how their confidence relates to their actual competence.\n\n\n\n\n AI in teaching\nAI agents in software engineering education, LLM-generated learning material and interactive course formats with LiaScript."
   },
   {
     "objectID": "research.html#topics",
     "href": "research.html#topics",
     "title": "Research",
     "section": "",
-    "text": "Affective systems. Computational models of empathy for artificial agents, based on the Perception-Action Model.\nHuman-robot interaction. How social and delivery robots communicate intent and emotion, and how people respond to them.\nAI literacy and Human-AI Agency. What students need beyond operating AI tools, and how their confidence relates to their actual competence.\nAI in teaching. AI agents in software engineering education, LLM-generated learning material and interactive course formats with LiaScript."
+    "text": "Affective systems\nComputational models of empathy for artificial agents, based on the Perception-Action Model.\n\n\n\n\n Human-robot interaction\nHow social and delivery robots communicate intent and emotion, and how people respond to them.\n\n\n\n\n AI literacy and Human-AI Agency\nWhat students need beyond operating AI tools, and how their confidence relates to their actual competence.\n\n\n\n\n AI in teaching\nAI agents in software engineering education, LLM-generated learning material and interactive course formats with LiaScript."
   },
   {
     "objectID": "research.html#projects",
     "href": "research.html#projects",
     "title": "Research",
     "section": "Projects",
-    "text": "Projects\nDiAgnostiK. AI-driven learning and competence assessment in vocational education, with trade-specific learning tasks generated by language models. uelu-digital.de\nIT2027. Member of the task force writing the ACM curriculum guideline for information technology education, lead of the User Experience domain.\nLEGAS. A cross-disciplinary learning game with generative AI for academic writing, run as a workshop at DELFI 2025. legas-workshop.de\nGruppenarbeit 2.0. Interactive group work in virtual spaces, Digital Fellowship of the Hochschuldidaktisches Zentrum Sachsen 2022 to 2023. groupwork-rethought.com"
+    "text": "Projects\n\n\n\n DiAgnostiK\nAI-driven learning and competence assessment in vocational education, with trade-specific learning tasks generated by language models.\nuelu-digital.de\n\n\n\n\n IT2027\nThe ACM curriculum guideline for information technology education.\nTask force member Lead, User Experience domain\n\n\n\n\n LEGAS\nA cross-disciplinary learning game with generative AI for academic writing, run as a workshop at DELFI 2025.\nlegas-workshop.de\n\n\n\n\n Gruppenarbeit 2.0\nInteractive group work in virtual spaces, Digital Fellowship of the Hochschuldidaktisches Zentrum Sachsen.\n2022 to 2023 groupwork-rethought.com"
   },
   {
     "objectID": "research.html#sotl-lehrnetzwerk-sachsen",
     "href": "research.html#sotl-lehrnetzwerk-sachsen",
     "title": "Research",
     "section": "SoTL-LehrNetzwerk Sachsen",
-    "text": "SoTL-LehrNetzwerk Sachsen\nScholarship of Teaching and Learning (SoTL) is the systematic study of teaching and student learning by the teachers themselves. The SoTL-LehrNetzwerk Sachsen brings together university teachers from Saxony and beyond who research their own teaching, work on studies in tandems or groups and discuss their results in the network. Volker Göhler relaunched the network in 2024 together with Paul Goldmann (Westsächsische Hochschule Zwickau) and Isabelle-Christine Panreck (katho NRW). Since then they have organised an annual meeting: 2024 in Dresden, 2025 and 2026 in Leipzig. Programme of the 2026 meeting"
+    "text": "SoTL-LehrNetzwerk Sachsen\n\nScholarship of Teaching and Learning (SoTL) is the systematic study of teaching and student learning by the teachers themselves. The SoTL-LehrNetzwerk Sachsen brings together university teachers from Saxony and beyond who research their own teaching, work on studies in tandems or groups and discuss their results in the network.\nVolker Göhler relaunched the network in 2024 together with Paul Goldmann (Westsächsische Hochschule Zwickau) and Isabelle-Christine Panreck (katho NRW). Since then they have organised an annual meeting.\n\n2024 Dresden 2025 Leipzig 2026 Leipzig\n\nProgramme of the 2026 meeting"
   },
   {
     "objectID": "talks.html",
