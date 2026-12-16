@@ -6,6 +6,7 @@ project:
     - talks.qmd
     - teaching.qmd
     - legal-notice.qmd
+    - privacy.qmd
 
 lang: en
 
@@ -30,3 +31,5 @@ website:
     right:
       - href: legal-notice.qmd
         text: Legal notice
+      - href: privacy.qmd
+        text: Privacy

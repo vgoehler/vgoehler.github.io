@@ -1,0 +1,5 @@
+/*-- scss:defaults --*/
+// No Google Fonts: the Cosmo theme would load Source Sans Pro from
+// fonts.googleapis.com, which sends visitors' IP addresses to Google.
+$web-font-path: false;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;

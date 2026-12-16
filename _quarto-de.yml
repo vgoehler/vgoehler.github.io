@@ -7,6 +7,7 @@ project:
     - de/vortraege.qmd
     - de/lehre.qmd
     - de/impressum.qmd
+    - de/datenschutz.qmd
 
 
 website:
@@ -30,3 +31,5 @@ website:
     right:
       - href: de/impressum.qmd
         text: Impressum
+      - href: de/datenschutz.qmd
+        text: Datenschutz

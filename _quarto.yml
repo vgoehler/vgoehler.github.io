@@ -21,6 +21,8 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
+    # no math on the site, and MathJax would be loaded from a CDN
+    html-math-method: plain
     toc: false

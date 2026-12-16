@@ -1,0 +1,45 @@
+---
+title: "Privacy policy"
+---
+
+## Controller
+
+Volker Göhler  
+c/o Freiberg University of Mining and Technology  
+Institute of Computer Science  
+Bernhard-von-Cotta-Str. 2  
+09599 Freiberg, Germany  
+Email: [volker.goehler@informatik.tu-freiberg.de](mailto:volker.goehler@informatik.tu-freiberg.de)
+
+## Hosting by GitHub Pages
+
+This website is served by GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
+When a page is requested, GitHub processes technically necessary data, in particular the IP address, date and time of the request, the requested address and information on browser and operating system.
+This serves the delivery and security of the website.
+The legal basis is Art. 6(1)(f) GDPR, the legitimate interest being a reliable and secure website.
+
+The data is transferred to the USA.
+GitHub is certified under the EU-US Data Privacy Framework, which is covered by an adequacy decision of the European Commission.
+Details are in the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## No cookies, no tracking
+
+This website sets no cookies, uses no analytics or tracking services and loads no content from other servers, fonts included.
+
+## Contact by email
+
+If you contact me by email, your details are processed to handle your request.
+The legal basis is Art. 6(1)(f) GDPR, or Art. 6(1)(b) GDPR for requests concerning a contract.
+The data is deleted once it is no longer needed for the request and no retention obligations apply.
+
+## Links to other websites
+
+This website links to other services such as ORCID, Google Scholar, ResearchGate, LinkedIn, GitHub and publishers' pages.
+Data is only transferred to these providers once you follow a link, and their own privacy policies apply there.
+
+## Your rights
+
+You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object to processing (Art. 21).
+You can also lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), for example the [Saxon Data Protection and Transparency Commissioner](https://www.datenschutz.sachsen.de).
+
+The German [Datenschutzerklärung](/de/datenschutz.html) is the legally binding version.
